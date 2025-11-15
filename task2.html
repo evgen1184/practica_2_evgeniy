@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Природа России</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>Путешествия по России</h1>
+    </header>
+    
+    <nav>
+        <a href="#about">О проекте</a>
+        <a href="#destinations">Направления</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#plan">Планирование</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+    
+    <main>
+        <section id="about">
+            <h2>О проекте</h2>
+            <p>Добро пожаловать на сайт "Путешествия по России"! Здесь вы найдете информацию о самых интересных местах нашей страны.</p>
+            <p>Россия - самая большая страна в мире, и на ее территории расположено множество уникальных природных и культурных достопримечательностей.</p>
+        </section>
+        
+        <section id="destinations">
+            <h2>Популярные направления</h2>
+            
+            <h3>Топ-5 направлений для путешествий по России:</h3>
+            <ol>
+                <li>Озеро Байкал</li>
+                <li>Камчатка</li>
+                <li>Золотое кольцо России</li>
+                <li>Алтай</li>
+                <li>Калининградская область</li>
+            </ol>
+            
+            <h3>Сравнение направлений</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Направление</th>
+                        <th>Лучшее время для посещения</th>
+                        <th>Средняя стоимость поездки</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Озеро Байкал</td>
+                        <td>Июль-август</td>
+                        <td>35 000 руб.</td>
+                    </tr>
+                    <tr>
+                        <td>Камчатка</td>
+                        <td>Июль-сентябрь</td>
+                        <td>75 000 руб.</td>
+                    </tr>
+                    <tr>
+                        <td>Золотое кольцо</td>
+                        <td>Май-сентябрь</td>
+                        <td>25 000 руб.</td>
+                    </tr>
+                    <tr>
+                        <td>Алтай</td>
+                        <td>Июнь-август</td>
+                        <td>35 000 руб.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section id="gallery">
+            <h2>Галерея</h2>
+            
+            <h3>Озеро Байкал</h3>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Мыс_Лударь%2C_17_июня_2013_года.jpg/960px-Мыс_Лударь%2C_17_июня_2013_года.jpg" alt="Озеро Байкал">
+            <p>Озеро Байкал - самое глубокое озеро в мире</p>
+            
+            <h3>Камчатка</h3>
+            <img src="https://kamgov.ru/assets/gallery_thumbnails/03/035a613ee6c5c10bbf51a7800d0d4f30.jpg_large" alt="Камчатка">
+            <p>Камчатка - край вулканов и гейзеров</p>
+            
+            <h3>Алтай</h3>
+            <img src="https://aurora-altai.ru/upload/resize_cache/iblock/561/2wva53gik2ci0wdguzjjyyx9wlek95zc/1080_810_2/Altay-letom.jpg" alt="Алтай">
+            <p>Алтай - горный край с уникальной природой</p>
+            
+            <p>Больше фотографий вы можете найти на наших ресурсах:</p>
+            <ul>
+                <li><a href="https://i.pinimg.com/originals/2b/ea/11/2bea1126ae4c832eea5446f8f7db0639.jpg" target="_blank">Фото Байкала</a></li>
+                <li><a href="https://cdn.culture.ru/images/8bc3800f-bc8e-5072-aeea-49e7eb3efea5" target="_blank">Фото Камчатки</a></li>
+                <li><a href="http://www.ap22.ru/netcat_files/multifile/2546/165482/bg_altay_little.jpg" target="_blank">Фото Алтая</a></li>
+            </ul>
+        </section>
+        
+        <section id="plan">
+            <h2>Планирование путешествия</h2>
+            
+            <form id="travel-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="destination">Выберите направление:</label>
+                    <select id="destination" name="destination">
+                        <option value="">--Выберите направление--</option>
+                        <option value="baikal">Озеро Байкал</option>
+                        <option value="kamchatka">Камчатка</option>
+                        <option value="golden-ring">Золотое кольцо</option>
+                        <option value="altai">Алтай</option>
+                        <option value="kaliningrad">Калининградская область</option>
+                    </select>
+                </div>
+                
+                
+                <div class="form-group">
+                    <label>Тип путешествия:</label>
+                    <div>
+                        <label for="individual">Индивидуальное</label>
+                        <input type="radio" id="individual" name="travel-type" value="individual">
+                    </div>
+                    <div>
+                        <label for="group">Групповое</label>
+                        <input type="radio" id="group" name="travel-type" value="group">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Дополнительные услуги:</label>
+                    <div>
+                        <label for="guide">Гид</label>
+                        <input type="checkbox" id="guide" name="services" value="guide">
+                    </div>
+                    <div>
+                        <label for="transport">Трансфер</label>
+                        <input type="checkbox" id="transport" name="services" value="transport">
+                    </div>
+                    <div>
+                        <label for="insurance">Страховка</label>
+                        <input type="checkbox" id="insurance" name="services" value="insurance">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="comments">Комментарии и пожелания:</label>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+                </div>
+                
+                <button type="submit">Отправить заявку</button>
+                <button type="reset">Очистить форму</button>
+            </form>
+        </section>
+        
+        <section id="contact">
+            <h2>Контакты</h2>
+            <p>Свяжитесь с нами для получения дополнительной информации:</p>
+            
+            <ul>
+                <li>Телефон: <a href="tel:+79991234567">+7 (842) 123-45-67</a></li>
+                <li>Email: <a href="mailto:info@travel-russia.ru">info@travel-russia.ru</a></li>
+                <li>Адрес: Тольятти, ул. Путешественников, д. 10</li>
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Путешествия по России. Все права защищены.</p>
+    </footer>
+</body>
+</html>
